@@ -6,6 +6,7 @@ Honours Economics student at Western University (May 2028), working in quantitat
 
 | Repo | What it does |
 |---|---|
+| [model-validation-study](https://github.com/armanahmadica/model-validation-study) | Independent validation of derivative pricing models structured per OSFI E-23 / SR 11-7: from-scratch challenger library (2,225 tests), a 5,098-point benchmark grid, 16 internal consistency checks, and acceptance criteria pre-registered before any benchmark output |
 | [options-pricing](https://github.com/armanahmadica/options-pricing) | Black-Scholes greeks, CRR binomial trees for American exercise, implied vol inversion, and implied rates/dividend yields from put-call parity |
 | [portfolio-optimizer](https://github.com/armanahmadica/portfolio-optimizer) | Mean-variance frontier with long-only constraints, covariance shrinkage, and a rebalancing backtest with transaction costs |
 | [rule-based-backtest](https://github.com/armanahmadica/rule-based-backtest) | Bracket-order backtesting engine with fixed-fractional risk sizing in R multiples and hard daily/max drawdown guards, formalizing the process I traded funded accounts with |
